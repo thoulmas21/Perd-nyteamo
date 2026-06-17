@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perdón ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    overflow:hidden;
+    color:white;
+    background: linear-gradient(-45deg, #6a0dad, #4b0082, #00c853, #00e676);
+    background-size:400% 400%;
+    animation:fondo 10s ease infinite;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.contenedor{
+    max-width:800px;
+    padding:30px;
+}
+
+button{
+    background:white;
+    color:#6a0dad;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:1.2rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.oculto{
+    display:none;
+}
+
+.texto{
+    font-size:1.4rem;
+    line-height:1.8;
+    margin-bottom:25px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- Pantalla inicial -->
+    <div id="inicio">
+        <button onclick="mostrarPerdon()">Perdón</button>
+    </div>
+
+    <!-- Mensaje de perdón -->
+    <div id="perdon" class="oculto">
+        <p class="texto">
+            Pollo perdón por todo, sé que no he sido el mejor novio ni la mejor
+            persona estos días y la verdad estoy arrepentido de todo. En serio
+            te pido disculpas desde el fondo de mi corazón y en serio espero
+            me perdones y no te alejes de mí. ❤️
+        </p>
+
+        <button onclick="mostrarAmor()">Te amo</button>
+    </div>
+
+    <!-- Mensaje final -->
+    <div id="amor" class="oculto">
+        <p class="texto">
+            "Tal vez no pueda verte todos los días, abrazarte, mirarte frente a
+            frente, pero siempre te llevo en mis pensamientos y especialmente
+            en mi corazón. ❤️"
+        </p>
+    </div>
+
+</div>
+
+<script>
+function mostrarPerdon(){
+    document.getElementById("inicio").classList.add("oculto");
+    document.getElementById("perdon").classList.remove("oculto");
+}
+
+function mostrarAmor(){
+    document.getElementById("perdon").classList.add("oculto");
+    document.getElementById("amor").classList.remove("oculto");
+}
+</script>
+
+</body>
+</html>
